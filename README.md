@@ -3,7 +3,7 @@
 ## Pentesting · Offensive Security · Ethical Hacking
 
 ![eJPTv2](https://img.shields.io/badge/eJPTv2-Certified-2ea44f?style=flat-square)
-![CRTP](https://img.shields.io/badge/CRTP-In%20progress-e67e00?style=flat-square)
+![CRTP](https://img.shields.io/badge/CRTP-Certified-e67e00?style=flat-square)
 ![HackTheBox](https://img.shields.io/badge/HackTheBox-Active-9fef00?style=flat-square&logo=hackthebox&logoColor=black)
 ![Writeups](https://img.shields.io/badge/Writeups-30+-1a3a6b?style=flat-square)
 
@@ -16,7 +16,7 @@ My learning style is practical and documented. Every machine I solve ends up as 
 ## Certifications
 
 **eJPTv2 — eLearnSecurity Junior Penetration Tester** · INE Security · 03/2026  
-**CRTP — Certified Red Team Professional** · Altered Security · In progress
+**CRTP — Certified Red Team Professional** · Altered Security · 12/2026
 
 ---
 
@@ -24,7 +24,7 @@ My learning style is practical and documented. Every machine I solve ends up as 
 
 Preparing the **BSCP**, which requires real mastery of web vulnerabilities and advanced Burp Suite usage. It is not a certification you pass by memorising: it requires solving practical PortSwigger Web Security Academy labs under time pressure.
 
-In parallel, I keep active on **HackTheBox** and publish writeups for every machine at [blog.antoniovergara.es](https://blog.antoniovergara.es). Over 16 published so far, covering reconnaissance, enumeration, exploitation and privilege escalation on Linux and Windows environments.
+In parallel, I keep active on **HackTheBox** and publish writeups for every machine at [gitbook]([https://blog.antoniovergara.es](https://avmsec.gitbook.io/avmsec-docs)). Over 60 published so far, covering reconnaissance, enumeration, exploitation and privilege escalation on Linux and Windows environments.
 
 ---
 
