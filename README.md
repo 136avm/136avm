@@ -24,7 +24,7 @@ My learning style is practical and documented. Every machine I solve ends up as 
 
 Preparing the **BSCP**, which requires real mastery of web vulnerabilities and advanced Burp Suite usage. It is not a certification you pass by memorising: it requires solving practical PortSwigger Web Security Academy labs under time pressure.
 
-In parallel, I keep active on **HackTheBox** and publish writeups for every machine at [gitbook]([https://blog.antoniovergara.es](https://avmsec.gitbook.io/avmsec-docs)). Over 60 published so far, covering reconnaissance, enumeration, exploitation and privilege escalation on Linux and Windows environments.
+In parallel, I keep active on **HackTheBox** and publish writeups for every machine at [gitbook]([https://blog.antoniovergara.es](https://avmsec.gitbook.io/avmsec-docs). Over 60 published so far, covering reconnaissance, enumeration, exploitation and privilege escalation on Linux and Windows environments.
 
 ---
 
